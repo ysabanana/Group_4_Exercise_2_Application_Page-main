@@ -1,0 +1,26 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Page Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card" id="loginBox">
+        <h2 class="title">Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()" class="btn">Sign In</button>
+        <p id="errorMsg" class="error"></p>
+    </div>
+
+    <div class="card" id="welcomeBox" style="display:none;">
+        <h2 class="welcome-text">Welcome To Our Group Page!</h2>
+        <button onclick="logout()" class="btn">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
